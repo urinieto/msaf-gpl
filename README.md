@@ -1,5 +1,12 @@
 # Music Structure Analysis Framework - GPL version
 
+> **This repository is obsolete.** [MSAF](https://github.com/urinieto/msaf)
+> now includes its own reimplementations of Constrained Clustering (`cc`) and
+> SI-PLCA (`siplca`), released under MSAF's MIT license, so there is no need
+> to install anything from here. They are in MSAF's `main` branch and will be
+> part of its next release (after 0.1.84). This repository is kept only for
+> reference, and it is no longer maintained.
+
 This repo is complementary to [MSAF](https://github.com/urinieto/msaf) and it
 contains algorithms that were originally published under a GPL license.
 
